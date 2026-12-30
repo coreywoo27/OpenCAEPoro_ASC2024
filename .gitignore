@@ -1,0 +1,28 @@
+# Unpacked third-party libraries are already distributed in the tracked archives.
+/hypre-2.28.0/
+/lapack-3.11/
+/parmetis-4.0.3/
+/petsc-3.19.3/
+
+# Builds and installed binaries
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+install_manifest.txt
+*.o
+*.a
+*.so
+*.so.*
+/OpenCAEPoro/testOpenCAEPoro
+
+# Simulation output. Keep the supplied validation references.
+*.out
+!SUMMARY_ref.out
+*.log
+/OpenCAEPoro/log/
+*.vtk
+*.vtu
+*.pvtu
+slurm-*
